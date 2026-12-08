@@ -37,6 +37,8 @@ I once ran into my friend E. I've only ever talked to E a handful of times, but 
 
 I have a friend A who, if I was walking back to my house and he was biking and saw me would definitely pull over and give me a hug and beamingly inquire about my day, my work, and be genuinely quite excited about all my answers.
 
+> Important caveat: while i enjoy exuberant people, i also enjoy neurotic people. i find it  meaningful to help someone through a bought of sadness, or to be with them when sad even if i can't offer much help beyond my presence and some words.
+
 
 **I could be more exuberant**
 
