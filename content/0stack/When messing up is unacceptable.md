@@ -80,29 +80,28 @@ I want to **live precisely, intentionally.**
 
 **I want to love myself.** When I say messing up is unacceptable, you might initially get the misunderstanding that I'm planning on giving myself a hard time when I mess up. Of being a monk that works all the time and feels no joy only disappointment in his failures. Hopefully it's clear by now that I'd consider that to constitute messing up. Separate from any validation I may or may not receive, separate from any accomplishments I might or might not make, I want to treat myself well and have positive affect towards myself. At this moment, I feel happy that this one peculiar guy named Alek still exists. I want his story to be bright. 
 
-> Regrets, I've had a few
-> But then again, too few to mention 
-> *Or actually not "too few to mention perse, I could write 10 novels about them", instead: I don't want to focus on regrets too much atm, I want to focus on the things that I'm proud of myself for, wonderful aspects of myself.*
+> Regrets, I've had a few \
+> But then again, too few to mention \
+> *Or actually not "too few to mention perse, I could write 10 novels about them", instead: I don't want to focus on regrets too much atm, I want to focus on the things that I'm proud of myself for, wonderful aspects of myself.* 
 
-> I've loved, I've laughed and cried
-> *I've invented the quantum dinosaur method for bounding the maxload of linear hashing*
-> *I've poured water on my head*
-> *I've sung some karaoke and done some zumba*
-> I've had my fill, my share of losing
-> *At least 4 deaths*
-> And now, as tears subside
-> *thinking about times I've felt lots of pain and sadness*
-> I find it all so amusing
-> To think I did all that
-> And may I say, not in a shy way
-> Oh, no, oh, no, not me
-> I did it my way
+> I've loved, I've laughed and cried \
+> *I've invented the quantum dinosaur method for bounding the maxload of linear hashing* \
+> *I've poured water on my head* \
+> *I've sung some karaoke and done some zumba* \
+> I've had my fill, my share of losing \
+> *At least 4 deaths* \
+> And now, as tears subside \
+> *thinking about times I've felt lots of pain and sadness* \
+> I find it all so amusing \
+> To think I did all that \
+> And may I say, not in a shy way \
+> Oh, no, oh, no, not me \
+> I did it my way 
 
-> For what is a man, what has he got?
-> If not himself, then he has naught
-> To say the things he truly feels
-> And not the words of one who kneels
-> The record shows I took the blows
-> And did it my way
->
+> For what is a man, what has he got? \
+> If not himself, then he has naught \
+> To say the things he truly feels \
+> And not the words of one who kneels \
+> The record shows I took the blows \
+> And did it my way \
 > Yes, it was my way
