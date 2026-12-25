@@ -25,7 +25,7 @@ If someone gives me critical feedback, rage would prevent me from learning from 
 
 If someone blocks me from getting what I want, rage would prevent me from understanding whether there was a good reason for me to not get that thing.
 
-Rage might be the opposite of [[Peace]]. Or maybe not; they're at least fairly anti-correlated.
+Rage might be the opposite of [[0stack/Peace]]. Or maybe not; they're at least fairly anti-correlated.
 
 Rage can lead one to feel overconfident.
 
